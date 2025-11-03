@@ -11,6 +11,7 @@ export default function App() {
       <button onClick={() => setCount(count - 1)} style={{ margin: '5px' }}>-</button>
       <button onClick={() => setCount(count + 1)} style={{ margin: '5px' }}>+</button>
       <button onClick={() => setCount(count + 2)} style={{ margin: '5px' }}>+</button>
+      <button onClick={() => setCount(count - 2)} style={{ margin: '5px' }}>+</button>
     </div>
   );
 }
